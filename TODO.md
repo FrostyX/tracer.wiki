@@ -1,7 +1,7 @@
 - ~~Print defined helpers~~
-- User only mode
+- ~~User only mode~~
 	- By default print only processes for which user have permissions to restart them
-	- Add `-r` or `--root` mode to show system processes
-	- Add `-e` or `--everyone` mode to show everyone's processes
-	- Add `-u` or `--user` mode to show specific user's processes
+	- ~~Add `-r` or `--root` mode to show system processes~~
+	- ~~Add `-e` or `--everyone` mode to show everyone's processes~~
+	- ~~Add `-u` or `--user` mode to show specific user's processes~~
 - Documentation generator
