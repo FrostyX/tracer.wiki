@@ -4,4 +4,5 @@
 	- ~~Add `-r` or `--root` mode to show system processes~~
 	- ~~Add `-e` or `--everyone` mode to show everyone's processes~~
 	- ~~Add `-u` or `--user` mode to show specific user's processes~~
+- Wait some time and reimplement dnf-tracer-plugin to use transaction API (see [46b6b83](https://github.com/akozumpl/dnf/commit/46b6b8345203d45936916cd3890b0e9b8189c2ab))
 - Documentation generator
