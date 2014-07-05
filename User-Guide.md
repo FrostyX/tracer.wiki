@@ -25,7 +25,7 @@ You got list of applications, but what next. There is `-s` or `--show` parameter
 	    State:       apache2 has been started by root 34 minutes ago. PID - 18816
 
 	    How to restart:
-			 /etc/init.d/apache2 restart
+			 service apache2 restart
 
 If you have any objections to described way how to restart it, please let me know.
 
