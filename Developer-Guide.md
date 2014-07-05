@@ -32,3 +32,29 @@ class Rpm(IPackageManager):
 	def _transactions_newer_than(self, unix_time):
 		...
 ```
+
+## Packaging
+Tracer uses [tito](https://github.com/dgoodwin/tito) for managing versions and doing all RPM stuff. There is quote what tito is:
+
+> Tito is a tool **for managing RPM based projects** using git for their source code repository
+
+That means if you are fedora user, you can use prepared `tito` package, but else you probably would have to install it by your own.
+
+Next, there is [Makefile](https://github.com/FrostyX/tracer/blob/master/Makefile) describing most of actions you might want to do.
+
+In general, managing versions
+
+	make release
+
+### Fedora
+
+	# Develop
+	[1] make rpm-test
+	[2] make rpm-try
+
+	# Create official package
+	[3] make rpm
+	
+- [1] Create RPM package from last commit.
+- [2] Same as [1] but additionally install it. 
+- [3] Create SRPM from last tag and ask [copr](https://copr.fedoraproject.org/coprs/) to build RPM packages and distribute it through [frostyx/tracer](https://copr.fedoraproject.org/coprs/frostyx/tracer/) repository. There is `.repo` files for [F19](https://copr.fedoraproject.org/coprs/frostyx/tracer/repo/fedora-19-i386/frostyx-tracer-fedora-19-i386.repo) and [F20](https://copr.fedoraproject.org/coprs/frostyx/tracer/repo/fedora-20-i386/frostyx-tracer-fedora-20-i386.repo)
