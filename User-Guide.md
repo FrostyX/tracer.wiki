@@ -49,7 +49,7 @@ When you use `-i` or `--interactive`, tracer will print number next to every app
 	    State:       mpd has been started by frostyx 23 hours ago. PID - 3751
 
 	    How to restart:
-			 /etc/init.d/mpd restart
+			 service mpd restart
 
 	-- Press enter to get list of applications --
 
