@@ -1,1 +1,21 @@
+There are few ways how to get tracer. Recommended is installing it through linux distribution package, but so far there are only few supported ditributions and even less of them has tracer packaged. If you are unlucky and can't find your system in the list, you can do three things.
+
+1. Create and maintain tracer package for your ditribution
+2. Request me to do it for you (but I don't promise that I will)
+3. Use tracer from git
+
+## Fedora
+Fedora is intended as primary system, so there shouldn't be a problem. You can simply add repository for [F19](https://copr.fedoraproject.org/coprs/frostyx/tracer/repo/fedora-19-i386/frostyx-tracer-fedora-19-i386.repo) or [F20](https://copr.fedoraproject.org/coprs/frostyx/tracer/repo/fedora-20-i386/frostyx-tracer-fedora-20-i386.repo) saving it as `/etc/yum.repos.d/tracer.repo`. Then install tracer using
+
+	dnf install tracer
+
+Please note that for DNF is also plugin which calls tracer after every successful transaction. You can install it using
+
+	dnf install dnf-tracer-plugin
+
+Take a look at [section about it](https://github.com/FrostyX/tracer/wiki/User-Guide#fedora---dnf-plugin) in User Guide.
+
+## Gentoo
+
+## Git
 	git clone git@github.com:FrostyX/tracer.git
