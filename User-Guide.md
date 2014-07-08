@@ -57,7 +57,7 @@ When you use `-i` or `--interactive`, tracer will print number next to every app
 ### Fedora - DNF plugin
 There is plugin for new fedora package manager - DNF. It calls tracer after every successful transaction.
 
-If you want this feature, make symlink of `integration/dnf/plugins/tracer.py` file to your [dnf plugin directory](http://akozumpl.github.io/dnf/api_conf.html#dnf.conf.Conf.pluginpath)
+If you want this feature, install the `dnf-tracer-plugin` package.
 
 	$[FrostyX  ~]-> sudo dnf update vim-X11
 	...
@@ -72,11 +72,11 @@ If you want this feature, make symlink of `integration/dnf/plugins/tracer.py` fi
 	  vim-enhanced.i686 2:7.4.179-1.fc20
 
 	You should restart:
-	gvim
+	  gvim
 
 	Done!
 
-If you cant see tracer section in your output, make sure that you don't have `plugins=0` in your `/etc/dnf/dnf.conf`.
+If you can't see tracer section in your output, make sure that in your `/etc/dnf/dnf.conf` is not `plugins=0` or specified [pluginpath](http://akozumpl.github.io/dnf/api_conf.html#dnf.conf.Conf.pluginpath) to different than default directory.
 
 ## Error occured
 Some weird error occured! What should I do?
