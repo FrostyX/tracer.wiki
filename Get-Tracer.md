@@ -16,6 +16,10 @@ Please note that for DNF is also plugin which calls tracer after every successfu
 Take a look at [section about it](https://github.com/FrostyX/tracer/wiki/User-Guide#fedora---dnf-plugin) in User Guide.
 
 ## Gentoo
+So far I have `tracer.ebuild` in my [personal overlay](https://github.com/frostyx/gentoo-overlay). Please take note that *is not* properly packaged - it just clone the git repository. However it has one relevant advantage and that is that it takes care about dependences
+
+	layman -a frostyx
+	emerge tracer
 
 ## Git
 	git clone git@github.com:FrostyX/tracer.git
