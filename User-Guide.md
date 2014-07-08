@@ -1,3 +1,6 @@
+## Installation
+Please, see how to [get tracer](https://github.com/FrostyX/tracer/wiki/Get-Tracer).
+
 ## Standard usage
 Standard way to use tracer is just running the `sudo tracer` command. I am working on user-only mode, but in this moment it runs only with root permissions (It needs access to your package manager's history). There you can see the output:
 
