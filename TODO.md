@@ -8,3 +8,4 @@
 - ~~Wait some time and reimplement dnf-tracer-plugin to use transaction API (see [46b6b83](https://github.com/akozumpl/dnf/commit/46b6b8345203d45936916cd3890b0e9b8189c2ab))~~
 - Documentation generator
 - ~~Add `-a` or `--all` mode to list even session and static applications~~
+- Add `--helpers` parameter to not list applications, but list their helpers
