@@ -9,3 +9,4 @@
 - Documentation generator
 - ~~Add `-a` or `--all` mode to list even session and static applications~~
 - Add `--helpers` parameter to not list applications, but list their helpers
+- Add information about what packages caused the modification, into the helper
