@@ -15,7 +15,7 @@ Standard way to use tracer is just running the `sudo tracer` command. I am worki
 	  - 6 processes requiring restarting your session (i.e. Logging out & Logging in again)
 	  - 2 processes requiring reboot
 
-As you can see, It hides few kind of applications to not bothering you with such that you can't control. But of course, if you want, you can see them all, use the `-a` or `--all` parameter.
+As you can see, It hides few kinds of applications to not bothering you with such that you can't control. But of course, if you want, you can see them all, use the `-a` or `--all` parameter.
 
 ## Helpers
 You got list of applications, but what next. There is `-s` or `--show` parameter for showing some handy informations. It displays package owning this application, what user started it and when, its PID and recommended way, how to restart it.
