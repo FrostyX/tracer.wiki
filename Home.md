@@ -9,8 +9,8 @@ How does he do it? He simply finds all packages you have modified since you boot
 ## Wiki
 - [User Guide](https://github.com/FrostyX/tracer/wiki/User-Guide)
 - [Developer Guide](https://github.com/FrostyX/tracer/wiki/Developer-Guide)
-- [Localization](https://github.com/FrostyX/tracer/wiki/Localization)
-- [Get Tracer](#)
+- ~~[Localization](https://github.com/FrostyX/tracer/wiki/Localization)~~
+- [Get Tracer](https://github.com/FrostyX/tracer/wiki/Get-Tracer)
 
 ## Feedback
 Please report any bugs or feature requests to [issues](https://github.com/FrostyX/tracer/issues) on this repository. Pull requests are also welcome. If you rather want a talk or something, you can find me on `#gentoo.cs` or `#fedora-cs` `@freenode` or you can [mail me](mailto:frostyx@email.cz).
