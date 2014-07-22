@@ -5,11 +5,12 @@ Please, see how to [get tracer](https://github.com/FrostyX/tracer/wiki/Get-Trace
 Standard way to use tracer is just running the `sudo tracer` command. I am working on user-only mode, but in this moment it runs only with root permissions (It needs access to your package manager's history). There you can see the output:
 
 	$[FrostyX  ~]-> sudo tracer
-	chromium
-	gvim
-	mpd
-	dolphin
-	apache2
+	You should restart:
+	  chromium
+	  gvim
+	  mpd
+	  dolphin
+	  apache2
 
 	Please note that there are:
 	  - 6 processes requiring restarting your session (i.e. Logging out & Logging in again)
