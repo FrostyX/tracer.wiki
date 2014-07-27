@@ -4,10 +4,11 @@
 	- ~~Add `-r` or `--root` mode to show system processes~~
 	- ~~Add `-e` or `--everyone` mode to show everyone's processes~~
 	- ~~Add `-u` or `--user` mode to show specific user's processes~~
-- Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`
 - ~~Wait some time and reimplement dnf-tracer-plugin to use transaction API (see [46b6b83](https://github.com/akozumpl/dnf/commit/46b6b8345203d45936916cd3890b0e9b8189c2ab))~~
-- Documentation generator
 - ~~Add `-a` or `--all` mode to list even session and static applications~~
 - ~~Add `--helpers` parameter to not list applications, but list their helpers~~
-- Add information about what packages caused the modification, into the helper
+- ~~Add information about what packages caused the modification, into the helper~~
+	- In verbose mode print even matching files
+- Documentation generator
 - Run tests in `make release`
+- Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`
