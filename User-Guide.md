@@ -19,7 +19,7 @@ Standard way to use tracer is just running the `sudo tracer` command. I am worki
 As you can see, It hides few kinds of applications to not bothering you with such that you can't control. But of course, if you want, you can see them all, use the `-a` or `--all` parameter.
 
 ## Helpers
-You got list of applications, but what next. There is `-s` or `--show` parameter for showing some handy informations. It displays package owning this application, what user started it and when, its PID and recommended way, how to restart it.
+You got list of applications, but what next. There is `-s` or `--show` parameter for showing some handy informations. It displays package owning this application, what user started it and when, its PID and recommended way, how to restart it. When you want to print helpers for all affected applications, you can use `--helpers` parameter.
 
 	$[FrostyX  ~]-> tracer -s apache2
 	* apache2
