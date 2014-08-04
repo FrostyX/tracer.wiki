@@ -34,7 +34,7 @@ You got list of applications, but what next. There is `-s` or `--show` parameter
 If you have any objections to described way how to restart it, please let me know.
 
 ## Interactive mode
-Printing helper for specific application is handy but not for every situation. For instance it can be little awkward to call `tracer -s app_name` for every listed application. That would be lot of boring and senseless typing so I am introducing interactive mode to you.
+Printing helper for specific application is handy but not for every situation. For instance it can be little awkward to call `tracer -s app_name` a lot of specific applications. That would be lot of boring and senseless typing so I am introducing interactive mode to you.
 
 When you use `-i` or `--interactive`, tracer will print number next to every application. Then you will be asked for input. That is simple way how to iterate through helpers for all applications.
 
