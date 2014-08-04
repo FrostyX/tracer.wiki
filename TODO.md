@@ -8,7 +8,7 @@
 - ~~Add `-a` or `--all` mode to list even session and static applications~~
 - ~~Add `--helpers` parameter to not list applications, but list their helpers~~
 - ~~Add information about what packages caused the modification, into the helper~~
-	- In verbose mode print even matching files
+	- ~~In verbose mode print even matching files~~
 - Documentation generator
 - ~~Run tests in `make release`~~
 - Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`
