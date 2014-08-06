@@ -57,6 +57,62 @@ When you use `-i` or `--interactive`, tracer will print number next to every app
 
 	-- Press enter to get list of applications --
 
+
+## Verbose
+Like most of UNIX programs, even tracer has `verbose` mode. It provides three levels of chattiness.
+
+Non-verbose mode
+
+	$[FrostyX  ~]-> sudo tracer -s gvim 
+	* gvim
+	    Package:     app-editors/gvim
+	    Description: GUI version of the Vim text editor
+	    Type:        Application
+	    State:       gvim has been started by frostyx 2 hours ago. PID - 8431
+	    
+	    How to restart:
+	        Sorry, It's not known
+
+
+
+First verbose level
+
+	$[FrostyX  ~]-> sudo tracer -s gvim -v
+	* gvim
+	    Package:     app-editors/gvim
+	    Description: GUI version of the Vim text editor
+	    Type:        Application
+	    State:       gvim has been started by frostyx 2 hours ago. PID - 8431
+	    
+	    Affected by:
+	        gnome-base/gvfs
+	        x11-libs/libX11
+
+	    How to restart:
+	        Sorry, It's not known
+
+Second verbose level
+
+	$[FrostyX  ~]-> sudo tracer -s gvim -vv
+	* gvim
+	    Package:     app-editors/gvim
+	    Description: GUI version of the Vim text editor
+	    Type:        Application
+	    State:       gvim has been started by frostyx 2 hours ago. PID - 8431
+	    
+	    Affected by:
+	        gnome-base/gvfs
+	            /usr/lib/gvfs/libgvfscommon.so
+	            /usr/lib/gio/modules/libgioremote-volume-monitor.so
+	            /usr/lib/gio/modules/libgvfsdbus.so
+	        x11-libs/libX11
+	            /usr/lib/libX11.so
+	            /usr/lib/libX11-xcb.so
+	            
+	    How to restart:
+	        Sorry, It's not known
+
+
 ## Distro-specific candy
 ### Fedora - DNF plugin
 There is plugin for new fedora package manager - DNF. It calls tracer after every successful transaction. Please note that it checks only packages in actual transaction, so if you run `tracer` from command line, you can actually get longer list.
