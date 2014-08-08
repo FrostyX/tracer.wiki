@@ -17,3 +17,5 @@
 - Probably dont print 'how to restart' section in helper for type `Application`
 - Probably print more lines of 'state' in helper when multiple application instances
 - Reimplement helpers on Gentoo to not use `equery`
+	- `provided_by(...)` - `equery`
+	- `package_info(...)` - `eix`
