@@ -19,3 +19,4 @@
 - Reimplement helpers on Gentoo to not use `equery`
 	- ~~`provided_by(...)` - `equery`~~
 	- `package_info(...)` - `eix`
+- Make `Application` values available through properties 
