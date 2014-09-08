@@ -22,4 +22,4 @@
 - ~~Make `Application` values available through properties~~
 - Create manpage
 - Deal with interpreted processes in helpers on Fedora [\[!\]](https://github.com/FrostyX/tracer/commit/66304f726448085ab4bd24809d58e134592ee4d9)
-- Debug the `_filename_without_version`
+- ~~Debug the `_filename_without_version`~~
