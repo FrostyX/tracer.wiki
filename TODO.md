@@ -24,3 +24,4 @@
 - ~~Deal with interpreted processes in helpers on Fedora [\[!\]]~~(https://github.com/FrostyX/tracer/commit/66304f726448085ab4bd24809d58e134592ee4d9)
 - ~~Debug the `_filename_without_version`~~
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
+- Use `rpm -qf /bin/ls --queryformat '%{NAME}\n'` instead of `_package_without_version`
