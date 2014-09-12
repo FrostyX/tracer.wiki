@@ -12,7 +12,7 @@
 		- When updated package owning showed application, dont print its files, but something
 - Documentation generator
 - ~~Run tests in `make release`~~
-- Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`
+- ~~Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`~~
 - ~~Remove duplicate files from 'affected by' section in helper~~
 - ~~Probably dont print 'how to restart' section in helper for type `Application`~~
 - Probably print more lines of 'state' in helper when multiple application instances
