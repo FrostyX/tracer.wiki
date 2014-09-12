@@ -1,3 +1,12 @@
+### Fix in 0.4.5
+- Documentation generator and versioning documentation with code
+- Create manpage
+- Deal with interpreted applications by shells (dzen2)
+- If process is affected by its child, print that in "affected by" helper section
+- Fix that stupid design when `package_info(...)` method has `app_name` argument.
+- Probably print more lines of 'state' in helper when multiple application instances
+
+### Older
 - ~~Print defined helpers~~
 - ~~User only mode~~
 	- By default print only processes for which user have permissions to restart them
@@ -21,12 +30,3 @@
 - ~~Deal with interpreted processes in helpers on Fedora [\[!\]](https://github.com/FrostyX/tracer/commit/66304f726448085ab4bd24809d58e134592ee4d9)~~
 - ~~Debug the `_filename_without_version`~~
 - ~~Use `rpm -qf /bin/ls --queryformat '%{NAME}\n'` instead of `_package_without_version`~~
-
-
-# Fix in 0.4.5
-- Documentation generator and versioning documentation with code
-- Create manpage
-- Deal with interpreted applications by shells (dzen2)
-- If process is affected by its child, print that in "affected by" helper section
-- Fix that stupid design when `package_info(...)` method has `app_name` argument.
-- Probably print more lines of 'state' in helper when multiple application instances
