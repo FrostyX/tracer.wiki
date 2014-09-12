@@ -1,7 +1,6 @@
 ### Fix in 0.4.5
 - Documentation generator and versioning documentation with code
 - Create manpage
-- Deal with interpreted applications by shells (dzen2)
 - If process is affected by its child, print that in "affected by" helper section
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - Probably print more lines of 'state' in helper when multiple application instances
