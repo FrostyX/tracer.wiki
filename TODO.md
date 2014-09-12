@@ -25,3 +25,5 @@
 - ~~Debug the `_filename_without_version`~~
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - ~~Use `rpm -qf /bin/ls --queryformat '%{NAME}\n'` instead of `_package_without_version`~~
+- Deal with interpreted applications by shells (dzen2)
+- If process is affected by its child, print that in "affected by" helper section
