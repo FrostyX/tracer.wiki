@@ -10,20 +10,23 @@
 - ~~Add information about what packages caused the modification, into the helper~~
 	- ~~In verbose mode print even matching files~~
 		- When updated package owning showed application, dont print its files, but something
-- Documentation generator
 - ~~Run tests in `make release`~~
 - ~~Add possibility to have user defined `applications.xml` in `/home` and `/etc` directories. Mainly for ignoring system-specific applications. Common applications *should be* reported and moved into `/usr/share`~~
 - ~~Remove duplicate files from 'affected by' section in helper~~
 - ~~Probably dont print 'how to restart' section in helper for type `Application`~~
-- Probably print more lines of 'state' in helper when multiple application instances
 - Reimplement helpers on Gentoo to not use `equery`
 	- ~~`provided_by(...)` - `equery`~~
 	- `package_info(...)` - `eix`
 - ~~Make `Application` values available through properties~~
-- Create manpage
 - ~~Deal with interpreted processes in helpers on Fedora [\[!\]](https://github.com/FrostyX/tracer/commit/66304f726448085ab4bd24809d58e134592ee4d9)~~
 - ~~Debug the `_filename_without_version`~~
-- Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - ~~Use `rpm -qf /bin/ls --queryformat '%{NAME}\n'` instead of `_package_without_version`~~
+
+
+# Fix in 0.4.5
+- Documentation generator and versioning documentation with code
+- Create manpage
 - Deal with interpreted applications by shells (dzen2)
 - If process is affected by its child, print that in "affected by" helper section
+- Fix that stupid design when `package_info(...)` method has `app_name` argument.
+- Probably print more lines of 'state' in helper when multiple application instances
