@@ -6,6 +6,7 @@
 - Probably print more lines of 'state' in helper when multiple application instances
 - ~~Issue [#9](https://github.com/FrostyX/tracer/issues/9)~~
 - UX Redesign
+- `ProcessesList.exclude_type(app_type)` should just `return ProcessesList.exclude_types([app_type])`
 
 ### Older
 - ~~Print defined helpers~~
