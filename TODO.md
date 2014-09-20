@@ -4,6 +4,7 @@
 - If process is affected by its child, print that in "affected by" helper section
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - Probably print more lines of 'state' in helper when multiple application instances
+- Print `sudo ...` in 'how to restart' when user is not root
 - ~~Issue [#9](https://github.com/FrostyX/tracer/issues/9)~~
 - ~~UX Redesign~~
 - ~~`ProcessesList.exclude_type(app_type)` should just `return ProcessesList.exclude_types([app_type])`~~
