@@ -5,7 +5,7 @@
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - Probably print more lines of 'state' in helper when multiple application instances
 - When showing helper, dont print how to restart if application actually doesnt need restart
-- Print `sudo ...` in 'how to restart' when user is not root
+- ~~Print `sudo ...` in 'how to restart' when user is not root~~
 - ~~Issue [#9](https://github.com/FrostyX/tracer/issues/9)~~
 - ~~UX Redesign~~
 - ~~`ProcessesList.exclude_type(app_type)` should just `return ProcessesList.exclude_types([app_type])`~~
