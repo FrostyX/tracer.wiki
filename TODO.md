@@ -4,7 +4,7 @@
 - ~~If process is affected by its child, print that in "affected by" helper section~~
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - ~~Implement possibility to `action="ignore"` for Applications~~
-- Probably print more lines of 'state' in helper when multiple application instances
+- ~~Probably print more lines of 'state' in helper when multiple application instances~~
 - Cache list of packages from package managers
 - ~~When showing helper, dont print how to restart if application actually doesnt need restart~~
 - ~~Print `sudo ...` in 'how to restart' when user is not root~~
