@@ -1,6 +1,6 @@
 Welcome to the tracer wiki!
 
-## Tracer
+## Tracer [<img src="https://travis-ci.org/FrostyX/tracer.svg?branch=master" alt="Travis" align="right">](https://travis-ci.org/FrostyX/tracer)
 
 Tracer finds outdated running applications in your system
 
