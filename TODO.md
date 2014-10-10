@@ -1,5 +1,5 @@
 ### Fix in 0.4.5
-- Documentation generator and versioning documentation with code
+- ~~Documentation generator and versioning documentation with code~~
 - Create manpage
 - ~~If process is affected by its child, print that in "affected by" helper section~~
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
