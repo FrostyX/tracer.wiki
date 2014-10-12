@@ -1,4 +1,5 @@
 ### Fix in 0.4.5
+- Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Documentation generator and versioning documentation with code~~
 - Create manpage
 - ~~If process is affected by its child, print that in "affected by" helper section~~
