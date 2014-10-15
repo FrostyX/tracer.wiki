@@ -1,11 +1,11 @@
 ### Fix in 0.5.1
 - Don't print tracer, its subprocesses or its sudo in processes list
 - Create manpage
+- Fix that stupid design when `package_info(...)` method has `app_name` argument.
 
 ### Fix in 0.5.0
 - ~~Documentation generator and versioning documentation with code~~
 - ~~If process is affected by its child, print that in "affected by" helper section~~
-- Fix that stupid design when `package_info(...)` method has `app_name` argument.
 - ~~Implement possibility to `action="ignore"` for Applications~~
 - ~~Probably print more lines of 'state' in helper when multiple application instances~~
 - Cache list of packages from package managers
