@@ -1,4 +1,4 @@
-Documentation was moved to <http://docs.tracer-package.com/en/latest/>
+**Documentation was moved to** <http://docs.tracer-package.com/en/latest/>
 
 ## Tracer [<img src="https://coveralls.io/repos/FrostyX/tracer/badge.png?branch=master" alt="Coverage Status" align="right">](https://coveralls.io/r/FrostyX/tracer?branch=master)[<img src="https://travis-ci.org/FrostyX/tracer.svg?branch=master" alt="Travis" align="right">](https://travis-ci.org/FrostyX/tracer)
 
