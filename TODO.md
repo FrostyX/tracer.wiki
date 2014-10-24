@@ -1,4 +1,5 @@
 ### Fix in 0.5.2
+- Print helpers for all arguments passed to `--show`
 - Don't print tracer, its subprocesses or its sudo in processes list
 - Create manpage
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
