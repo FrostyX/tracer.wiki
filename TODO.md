@@ -1,4 +1,4 @@
-### Fix in 0.5.2
+### Fix in next release
 - ~~Print helpers for all arguments passed to `--show`~~
 - Don't print tracer, its subprocesses or its sudo in processes list
 - Create manpage
