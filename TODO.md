@@ -1,5 +1,5 @@
 ### Fix in next release
-- Interface providing informations about resources `tracer --show-resource=xy` for
+- Provide informations about resources `tracer --show-resource=xy` for
     - processes
     - packages
     - rules
