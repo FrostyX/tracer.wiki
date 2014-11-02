@@ -1,9 +1,9 @@
 ### Fix in next release
-- Interface providing informations about resources
-    - Processes
-    - Packages
-    - Rules
-    - Applications
+- Interface providing informations about resources `tracer --show-resource=xy` for
+    - processes
+    - packages
+    - rules
+    - applications
 - ~~Print helpers for all arguments passed to `--show`~~
 - Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Create manpage~~
