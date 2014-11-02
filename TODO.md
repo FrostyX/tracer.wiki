@@ -1,4 +1,9 @@
 ### Fix in next release
+- Interface providing informations about resources
+    - Processes
+    - Packages
+    - Rules
+    - Applications
 - ~~Print helpers for all arguments passed to `--show`~~
 - Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Create manpage~~
