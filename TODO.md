@@ -1,14 +1,15 @@
 ### Fix in next release
-- Provide informations about resources `tracer --show-resource=xy` for
-    - processes
-    - packages
-    - rules
-    - applications
-    - system (distribution, tracer's version, package manager, init system, uptime, users)
+- ~~Provide informations about resources `tracer --show-resource=xy` for~~
+    - ~~processes~~
+    - ~~packages~~
+    - ~~rules~~
+    - ~~applications~~
+    - ~~system (distribution, tracer's version, package manager, init system, uptime, users)~~
 - ~~Print helpers for all arguments passed to `--show`~~
 - Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Create manpage~~
 - Fix that stupid design when `package_info(...)` method has `app_name` argument.
+    - Implement `Package::_load_info()` which will create package manager object and call its `package_info(pkg_name)` on self name
 
 ### Fix in 0.5.0
 - ~~Documentation generator and versioning documentation with code~~
