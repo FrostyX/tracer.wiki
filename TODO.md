@@ -5,6 +5,7 @@
     - ~~rules~~
     - ~~applications~~
     - ~~system (distribution, tracer's version, package manager, init system, uptime, users)~~
+    - Update manual page
 - ~~Print helpers for all arguments passed to `--show`~~
 - Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Create manpage~~
