@@ -10,7 +10,7 @@
 - Don't print tracer, its subprocesses or its sudo in processes list
 - ~~Create manpage~~
 - ~~Fix that stupid design when `package_info(...)` method has `app_name` argument.~~
-    - Implement `Package::_load_info()` which will create package manager object and call its `package_info(pkg_name)` on self name
+    - ~~Implement `Package::load_info()` which will create package manager object and call its `load_package_info(...)` on self~~
 
 ### Fix in 0.5.0
 - ~~Documentation generator and versioning documentation with code~~
