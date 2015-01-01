@@ -1,4 +1,7 @@
 ### Fix in next release
+- Implement user configuration in `~/.config/tracer/tracer.conf`
+    - `DEFAULT_OPTS`
+    - `PACKAGE_MANAGER`
 - Document user configuration
 
 ### Fix in 0.5.5
