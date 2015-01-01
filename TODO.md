@@ -1,4 +1,7 @@
 ### Fix in next release
+- Document user configuration
+
+### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
     - ~~processes~~
     - ~~packages~~
