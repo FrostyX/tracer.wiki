@@ -1,4 +1,5 @@
 ### Fix in next release
+- Change default rule to `print` or `return`
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
