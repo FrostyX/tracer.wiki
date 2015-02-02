@@ -1,5 +1,5 @@
 ### Fix in next release
-- Change default rule to `print` or `return`
+- ~~Change default rule to `print` or `return` (no, `call-parent` will be the default action, but `print` is renamed to `return`~~
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
