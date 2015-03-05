@@ -5,6 +5,7 @@
     - `PACKAGE_MANAGER`
 - Document user configuration
 - Python3 support
+- Balíček pro `pip`
 
 ### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
