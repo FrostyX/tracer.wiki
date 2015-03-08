@@ -12,6 +12,7 @@
         - `affected_applications()` returning a `set()`
     - Methods will be lazy and return instance with `run()` method
     - Classes `Package`, `Application`, `Process` will be in API
+- Add section with uninstalled packages
 
 ### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
