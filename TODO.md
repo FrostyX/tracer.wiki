@@ -5,7 +5,8 @@
     - `PACKAGE_MANAGER`
 - Document user configuration
 - Python3 support
-- Balíček pro `pip`
+- Package for `pip`
+- Rewrite "Get Tracer" for Fedora. DNF repos are not needed
 
 ### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
