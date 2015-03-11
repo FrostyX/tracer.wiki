@@ -7,11 +7,11 @@
 - Python3 support
 - Package for `pip`
 - Rewrite "Get Tracer" for Fedora. DNF repos are not needed
-- Provide very simple API
+- ~~Provide very simple API~~
     - ~~Implement `Query` class providing methods:~~
         - ~~`affected_applications()` returning a `set()`~~
     - ~~Methods will be lazy and return instance with `run()` or `get()` method~~
-    - Classes `Package`, `Application`, `Process` will be in API
+    - ~~Classes `Package`, `Application`, `Process` will be in API~~
 - Add section with uninstalled packages
 
 ### Fix in 0.5.5
