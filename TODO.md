@@ -13,6 +13,7 @@
     - ~~Methods will be lazy and return instance with `run()` or `get()` method~~
     - ~~Classes `Package`, `Application`, `Process` will be in API~~
 - Add section with uninstalled packages
+- Use standard localization system
 
 ### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
