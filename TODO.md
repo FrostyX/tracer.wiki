@@ -6,7 +6,7 @@
 - Document user configuration
 - Python3 support
 - Package for `pip`
-- Rewrite "Get Tracer" for Fedora. DNF repos are not needed
+- ~~Rewrite "Get Tracer" for Fedora. DNF repos are not needed~~
 - ~~Provide very simple API~~
     - ~~Implement `Query` class providing methods:~~
         - ~~`affected_applications()` returning a `set()`~~
