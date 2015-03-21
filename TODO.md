@@ -3,7 +3,7 @@
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
-- Document user configuration
+    - Document user configuration
 - Python3 support
 - Package for `pip`
 - ~~Rewrite "Get Tracer" for Fedora. DNF repos are not needed~~
