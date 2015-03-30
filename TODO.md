@@ -1,18 +1,18 @@
 ### Fix in next release
+- Python3 support
+- Package for `pip`
+- Add section with uninstalled packages
 - ~~Change default rule to `print` or `return` (no, `call-parent` will be the default action, but `print` is renamed to `return`~~
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
     - Document user configuration
-- Python3 support
-- Package for `pip`
 - ~~Rewrite "Get Tracer" for Fedora. DNF repos are not needed~~
 - ~~Provide very simple API~~
     - ~~Implement `Query` class providing methods:~~
         - ~~`affected_applications()` returning a `set()`~~
     - ~~Methods will be lazy and return instance with `run()` or `get()` method~~
     - ~~Classes `Package`, `Application`, `Process` will be in API~~
-- Add section with uninstalled packages
 - ~~Use standard localization system~~
     - ~~Document it in Developer guide~~
 
