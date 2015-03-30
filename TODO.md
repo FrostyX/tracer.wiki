@@ -14,7 +14,7 @@
     - ~~Classes `Package`, `Application`, `Process` will be in API~~
 - Add section with uninstalled packages
 - ~~Use standard localization system~~
-    - Document it in Developer guide
+    - ~~Document it in Developer guide~~
 
 ### Fix in 0.5.5
 - ~~Provide informations about resources `tracer --show-resource=xy` for~~
