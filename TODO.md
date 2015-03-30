@@ -2,11 +2,11 @@
 - Python3 support
 - Package for `pip`
 - Add section with uninstalled packages
-- ~~Change default rule to `print` or `return` (no, `call-parent` will be the default action, but `print` is renamed to `return`~~
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
     - Document user configuration
+- ~~Change default rule to `print` or `return` (no, `call-parent` will be the default action, but `print` is renamed to `return`~~
 - ~~Rewrite "Get Tracer" for Fedora. DNF repos are not needed~~
 - ~~Provide very simple API~~
     - ~~Implement `Query` class providing methods:~~
