@@ -1,6 +1,6 @@
 ### Fix in next release
 - Python3 support
-- Package for `pip`
+- ~~Package for `pip`~~
 - Add section with uninstalled packages
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
