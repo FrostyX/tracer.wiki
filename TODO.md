@@ -1,5 +1,6 @@
 ### Fix in next release
 - Python3 support
+    - Try even DNF plugin on python3
 - ~~Package for `pip`~~
 - Add section with uninstalled packages
 - Implement user configuration in `~/.config/tracer/tracer.conf`
