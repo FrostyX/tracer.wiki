@@ -6,6 +6,7 @@
 - Add section with uninstalled packages
 - Incorrectly shown applications:
     - Don't appear: `xfce4-terminal`
+    - Interpreters: `sh`
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
