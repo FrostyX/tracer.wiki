@@ -9,6 +9,7 @@
     - WTF with: `ssh-agent` in Xfce
     - Interpreters: `sh`
     - Add `action="redirect" to="app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log` 
+    - Add `helper_note` to show additional info only in `--show`
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
