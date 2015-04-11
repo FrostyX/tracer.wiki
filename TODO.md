@@ -4,6 +4,8 @@
 - ~~Package for `pip`~~
 - Add section in `-s` showing what other applications the current one affects
 - Add section with uninstalled packages
+- Incorrectly shown applications:
+    - Don't appear: `xfce4-terminal`
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
