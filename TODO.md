@@ -6,6 +6,7 @@
 - Add section with uninstalled packages
 - Incorrectly shown applications:
     - Don't appear: `xfce4-terminal`
+    - WTF with: `ssh-agent` in Xfce
     - Interpreters: `sh`
     - Add `action="redirect" to="app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log` 
 - Implement user configuration in `~/.config/tracer/tracer.conf`
