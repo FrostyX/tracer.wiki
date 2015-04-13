@@ -2,7 +2,7 @@
 - ~~Python3 support~~
     - Try even DNF plugin on python3
 - ~~Package for `pip`~~
-- Add section in `-s` showing what other applications the current one affects
+- ~~Add section in `-s` showing what other applications the current one affects~~
 - Add section with uninstalled packages
 - Incorrectly shown applications:
     - Don't appear: `xfce4-terminal`
