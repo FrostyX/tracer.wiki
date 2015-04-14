@@ -9,7 +9,7 @@
     - Don't appear: `xfce4-terminal`
     - WTF with: `ssh-agent` in Xfce
     - Interpreters: `sh`
-    - Add `action="redirect" to="app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log` 
+    - ~~Add functionality for apps to `rename="dest_app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log`~~
     - ~~Add `helper_note` to show additional info only in `--show`: `Nautilus`, `Thunar`, `pcmanfm`~~
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
