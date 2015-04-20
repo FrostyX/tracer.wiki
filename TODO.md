@@ -1,20 +1,22 @@
 ### Fix in next release
+- Add section with uninstalled packages
+- Implement user configuration in `~/.config/tracer/tracer.conf`
+    - `DEFAULT_OPTS`
+    - `PACKAGE_MANAGER`
+    - Document user configuration
+
+### Fix in <=0.6.0
 - ~~Python3 support~~
     - ~~Fedora: <https://bugzilla.redhat.com/show_bug.cgi?id=1211258>~~
     - Try even DNF plugin on python3
 - ~~Package for `pip`~~
 - ~~Add section in `-s` showing what other applications the current one affects~~
-- Add section with uninstalled packages
 - Incorrectly shown applications:
     - Don't appear: `xfce4-terminal`
     - WTF with: `ssh-agent` in Xfce
     - Interpreters: `sh`
     - ~~Add functionality for apps to `rename="dest_app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log`~~
     - ~~Add `helper_note` to show additional info only in `--show`: `Nautilus`, `Thunar`, `pcmanfm`~~
-- Implement user configuration in `~/.config/tracer/tracer.conf`
-    - `DEFAULT_OPTS`
-    - `PACKAGE_MANAGER`
-    - Document user configuration
 - ~~Change default rule to `print` or `return` (no, `call-parent` will be the default action, but `print` is renamed to `return`~~
 - ~~Rewrite "Get Tracer" for Fedora. DNF repos are not needed~~
 - ~~Provide very simple API~~
