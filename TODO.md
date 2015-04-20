@@ -8,7 +8,7 @@
 ### Fix in <=0.6.0
 - ~~Python3 support~~
     - ~~Fedora: <https://bugzilla.redhat.com/show_bug.cgi?id=1211258>~~
-    - Try even DNF plugin on python3
+    - ~~Try even DNF plugin on python3~~
 - ~~Package for `pip`~~
 - ~~Add section in `-s` showing what other applications the current one affects~~
 - Incorrectly shown applications:
