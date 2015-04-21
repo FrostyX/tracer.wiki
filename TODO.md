@@ -13,7 +13,7 @@
 - ~~Add section in `-s` showing what other applications the current one affects~~
 - Obsolete `tracer pkg1 pkg2` with `tracer -p pkg1 pkg2`. Argument is `-p` or `--packages`
 - Incorrectly shown applications:
-    - Don't appear: `xfce4-terminal`
+    - ~~Don't appear: `xfce4-terminal`~~
     - WTF with: `ssh-agent` in Xfce
     - Interpreters: `sh`
     - ~~Add functionality for apps to `rename="dest_app_name"`. See applications `abrt-dump-journal-oops` and `abrt-watch-log`~~
