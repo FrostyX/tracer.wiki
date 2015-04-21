@@ -11,6 +11,7 @@
     - ~~Try even DNF plugin on python3~~
 - ~~Package for `pip`~~
 - ~~Add section in `-s` showing what other applications the current one affects~~
+- Obsolete `tracer pkg1 pkg2` with `tracer -p pkg1 pkg2`. Argument is `-p` or `--packages`
 - Incorrectly shown applications:
     - Don't appear: `xfce4-terminal`
     - WTF with: `ssh-agent` in Xfce
