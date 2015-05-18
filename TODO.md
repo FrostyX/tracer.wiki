@@ -6,6 +6,7 @@
     - Document user configuration
         - XML files
         - Config file
+- Fix releasing version on non-english system
 
 ### Fix in <=0.6.0
 - ~~Python3 support~~
