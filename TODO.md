@@ -1,5 +1,5 @@
 ### Fix in next release
-- Add section with uninstalled packages
+- ~~Add section with uninstalled packages~~
 - Implement user configuration in `~/.config/tracer/tracer.conf`
     - `DEFAULT_OPTS`
     - `PACKAGE_MANAGER`
