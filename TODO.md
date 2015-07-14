@@ -12,6 +12,7 @@
     - Implement function decorator to have @match("app_name") or `@match(["app_name1", "app_name2"])`. Other possible names can be `@on`, `@when`, `@app`, `@hook` ...
     - Hook function will have only `*args` and `**kwargs` arguments
 - Add `--services-only` and `--daemons-only` equivalent arguments
+- Autodetect services and daemons
 
 ### Fix in <=0.6.0
 - ~~Python3 support~~
