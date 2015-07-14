@@ -13,6 +13,7 @@
     - Hook function will have only `*args` and `**kwargs` arguments
 - Add `--services-only` and `--daemons-only` equivalent arguments
 - Autodetect services and daemons
+- Probably trace services separately, because i.e. service files aren't showed by `lsof`
 
 ### Fix in <=0.6.0
 - ~~Python3 support~~
