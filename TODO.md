@@ -9,6 +9,7 @@
 - Fix releasing version on non-english system
 - Implement hooks functionality
     - No need for `--hooks-only` parameter, its possible to use `tracer &> /dev/null`
+        - Actually if some hook side effect is only printing, the command above will throw it away with the rest of tracer's output.
     - Implement function decorator to have @match("app_name") or `@match(["app_name1", "app_name2"])`. Other possible names can be `@on`, `@when`, `@app`, `@hook` ...
     - Hook function will have only `*args` and `**kwargs` arguments
     - Hook directory will be `data/hooks` and `~/.config/tracer/hooks`
