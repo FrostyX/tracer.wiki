@@ -6,7 +6,7 @@
     - Document user configuration
         - XML files
         - Config file
-- Fix releasing version on non-english system
+- ~~Fix releasing version on non-english system~~
 - ~~Implement hooks functionality~~
     - ~~No need for `--hooks-only` parameter, its possible to use `tracer &> /dev/null`~~
         - ~~Actually if some hook side effect is only printing, the command above will throw it away with the rest of tracer's output.~~
