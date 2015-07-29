@@ -13,7 +13,7 @@
     - ~~Implement function decorator to have @match("app_name") or `@match(["app_name1", "app_name2"])`. Other possible names can be `@on`, `@when`, `@app`, `@hook` ...~~
     - Hook function will have only `*args` and `**kwargs` arguments
     - ~~Hook directory will be `data/hooks` and `~/.config/tracer/hooks`~~
-- Add `--services-only` and `--daemons-only` equivalent arguments (`tracer --packages at -n -e`)
+- ~~Add `--services-only` and `--daemons-only` equivalent arguments (`tracer --packages at -n -e`)~~
 - Autodetect services and daemons
 - Probably trace services separately, because i.e. service files aren't showed by `lsof`
 
