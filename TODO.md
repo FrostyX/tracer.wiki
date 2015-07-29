@@ -14,7 +14,7 @@
     - Hook function will have only `*args` and `**kwargs` arguments
     - ~~Hook directory will be `data/hooks` and `~/.config/tracer/hooks`~~
 - ~~Add `--services-only` and `--daemons-only` equivalent arguments (`tracer --packages at -n -e`)~~
-- Autodetect services and daemons
+- Autodetect services and daemons (See `/usr/lib/systemd/system/atd.service`)
 - Probably trace services separately, because i.e. service files aren't showed by `lsof`
 
 ### Fix in <=0.6.0
